@@ -1,6 +1,7 @@
 # Ex02 Commercial Website
 ## Date: 01-12-2026
-
+## NAME: VARSHA SARATHI
+## REG NO: 212223040233
 ## AIM
 To create a commercial website using CSS Flexbox.
 
